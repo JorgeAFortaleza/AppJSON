@@ -7,7 +7,7 @@ import streamlit as st
 # Configuración de la página
 # ------------------------------
 st.set_page_config(
-    page_title="Generador JSON + Base64 desde Excel",
+    page_title="Generador JSON + Base64 desde Plantilla Excel Para Seprelad",
     page_icon="📄",
     layout="centered"
 )
